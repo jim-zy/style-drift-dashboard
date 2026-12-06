@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "import": {
+    "method": "Reuse already exported measurements",
+    "pair_rows": 928571,
+    "text_identities": 417300
+  },
+  "timings": {
+    "subset_saved_results": {
+      "computed_model_scores": 0,
+      "elapsed_seconds": 19.20899895799994
+    }
+  },
+  "elapsed_seconds": 19.208999666999944,
+  "checkpoint": "metric_checkpoint.sqlite3",
+  "pair_scores": "pair_scores.parquet",
+  "semantic_coverage": "semantic_coverage.parquet",
+  "embeddings": {
+    "cmv": {
+      "embeddings": "embeddings/cmv/sbert.npy",
+      "index": "embeddings/cmv/sbert_index.parquet"
+    },
+    "eli5": {
+      "embeddings": "embeddings/eli5/sbert.npy",
+      "index": "embeddings/eli5/sbert_index.parquet"
+    },
+    "sci_gen": {
+      "embeddings": "embeddings/sci_gen/sbert.npy",
+      "index": "embeddings/sci_gen/sbert_index.parquet"
+    },
+    "tldr": {
+      "embeddings": "embeddings/tldr/sbert.npy",
+      "index": "embeddings/tldr/sbert_index.parquet"
+    },
+    "wp": {
+      "embeddings": "embeddings/wp/sbert.npy",
+      "index": "embeddings/wp/sbert_index.parquet"
+    },
+    "xsum": {
+      "embeddings": "embeddings/xsum/sbert.npy",
+      "index": "embeddings/xsum/sbert_index.parquet"
+    },
+    "yelp": {
+      "embeddings": "embeddings/yelp/sbert.npy",
+      "index": "embeddings/yelp/sbert_index.parquet"
+    }
+  },
+  "pair_rows": 928571,
+  "coverage_rows": 834600,
+  "revision": "2026-11-29_reviewed_t0_exclusion",
+  "operation": "Subset existing scores and vectors; no model scoring",
+  "original_extraction_summary": "revisions/before_2026-11-29_reviewed_t0_exclusion/metrics_summary.json"
+}

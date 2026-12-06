@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-07T21:04:21.429187+00:00",
+  "datasets": [
+    "cmv",
+    "eli5",
+    "sci_gen",
+    "tldr",
+    "wp",
+    "xsum",
+    "yelp"
+  ],
+  "original_sources": [
+    "Human",
+    "OpenAI",
+    "PaLM",
+    "LLAMA",
+    "Tsinghua",
+    "BigScience",
+    "Eleuther-AI"
+  ],
+  "rewriting_conditions": [
+    "chatgpt",
+    "palm",
+    "dipper",
+    "dipper(low)",
+    "dipper(high)",
+    "pegasus(full)",
+    "pegasus(slight)"
+  ],
+  "chain_primary_key": [
+    "dataset",
+    "key",
+    "source",
+    "condition"
+  ],
+  "condition_policy": "Paraphraser family plus setting; different Dipper/Pegasus settings are distinct chains.",
+  "selection": "Every independently complete nonblank chain, excluding the explicitly reviewed T0 identities and their dependent branches.",
+  "split_policy": "All keys; no split files read, created or changed.",
+  "text_policy": "Exact CSV text preserved; only version metadata whitespace and orignal/original normalized.",
+  "scope_policy": "Seven original sources and seven rewriting conditions; out-of-scope input rows counted per file.",
+  "absence_policy": "Condition branches are counted for observed dataset/key/source identities; wholly absent original-source identities are not invented.",
+  "reference_modes": {
+    "baseline": "T0 to T0/T1/T2/T3",
+    "adjacent": "T0 to T1, T1 to T2, T2 to T3"
+  },
+  "counts": {
+    "datasets": 7,
+    "observed_chains": 135401,
+    "complete_nonempty_chains": 132653,
+    "excluded_chains": 2748,
+    "text_records": 417300,
+    "unique_text_contents": 411450,
+    "comparison_rows": 928571,
+    "unique_pairs": 682606,
+    "unique_content_pairs": 675189
+  },
+  "source_files": [
+    {
+      "path": "cmv_paraphrased.csv",
+      "sha256": "c74322fafa36fb3a138286ca2297822173f52db17e328d31e86f02efa1fa0405",
+      "size_bytes": 56418013,
+      "mtime_ns": 1790010190360412708,
+      "dataset": "cmv",
+      "input_rows": 35405,
+      "out_of_scope_rows": 0
+    },
+    {
+      "path": "eli5_paraphrased.csv",
+      "sha256": "518b31c2d62f1d8a261a9aa95b436f1d67f8a1250bc677a21b97c48560e3474a",
+      "size_bytes": 81586892,
+      "mtime_ns": 1790010190493241624,
+      "dataset": "eli5",
+      "input_rows": 69270,
+      "out_of_scope_rows": 0
+    },
+    {
+      "path": "sci_gen_paraphrased.csv",
+      "sha256": "b6346c7aa5e146d7016b918794c106bdf647f84811ac2c4ecf829a84ad8c7a8c",
+      "size_bytes": 82606175,
+      "mtime_ns": 1790010190619884124,
+      "dataset": "sci_gen",
+      "input_rows": 60166,
+      "out_of_scope_rows": 0
+    },
+    {
+      "path": "tldr_paraphrased.csv",
+      "sha256": "cd5057656a1978eaadf0968863b6cd178c16fa589bf165b7d2de9417b6819f57",
+      "size_bytes": 49046461,
+      "mtime_ns": 1790010190696112666,
+      "dataset": "tldr",
+      "input_rows": 53519,
+      "out_of_scope_rows": 0
+    },
+    {
+      "path": "wp_paraphrased.csv",
+      "sha256": "b7ddcc16314df1be7a951cc129c17cbea7c3066af7866aa31ffd1269235cb91f",
+      "size_bytes": 104102046,
+      "mtime_ns": 1790010190869038208,
+      "dataset": "wp",
+      "input_rows": 58417,
+      "out_of_scope_rows": 0
+    },
+    {
+      "path": "xsum_paraphrased.csv",
+      "sha256": "ff59e3ca32bbda66b824bc6ac04194031adeaeb387655487a9172708a3702cb2",
+      "size_bytes": 76806974,
+      "mtime_ns": 1790010190996372708,
+      "dataset": "xsum",
+      "input_rows": 70388,
+      "out_of_scope_rows": 0
+    },
+    {
+      "path": "yelp_paraphrased.csv",
+      "sha256": "ce5b680836d537f16ad903a1aa9c2950e153b77e49431c328db0b5a4179aa460",
+      "size_bytes": 70492257,
+      "mtime_ns": 1790010191136240333,
+      "dataset": "yelp",
+      "input_rows": 72847,
+      "out_of_scope_rows": 0
+    }
+  ],
+  "paths": {
+    "chains": "chains.parquet",
+    "texts": "texts.parquet",
+    "pair_scores": "pair_scores.parquet",
+    "semantic_coverage": "semantic_coverage.parquet",
+    "style_features": "style_features.parquet"
+  },
+  "versions": {
+    "pandas": "3.1.0",
+    "pyarrow": "26.0.1"
+  },
+  "preparation_code_sha256": "a21155c4d4a990803122780925ff680d13be11e5019d40fe2530fbde78d95b08",
+  "updated_utc": "2026-11-29T16:41:41.109041+00:00",
+  "reviewed_t0_exclusions": [
+    {
+      "dataset": "eli5",
+      "key": "eli5-19891",
+      "source": "PaLM",
+      "text": "\"",
+      "reason": "reviewed_t0_quotation_only"
+    }
+  ],
+  "reviewed_exclusion_policy": "A matching reviewed T0 identity and exact text exclude all its rewriting conditions.",
+  "revision": {
+    "id": "2026-11-29_reviewed_t0_exclusion",
+    "previous_counts": {
+      "datasets": 7,
+      "observed_chains": 135401,
+      "complete_nonempty_chains": 132659,
+      "excluded_chains": 2742,
+      "text_records": 417319,
+      "unique_text_contents": 411463,
+      "comparison_rows": 928613,
+      "unique_pairs": 682637,
+      "unique_content_pairs": 675210
+    },
+    "archive": "revisions/before_2026-11-29_reviewed_t0_exclusion",
+    "model_recomputation": false
+  }
+}

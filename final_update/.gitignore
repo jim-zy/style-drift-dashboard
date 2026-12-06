@@ -1,0 +1,5 @@
+# Generated text tables can contain the entire corpus; keep them local.
+outputs/
+__pycache__/
+*.pyc
+.venv/

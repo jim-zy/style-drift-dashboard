@@ -1,0 +1,272 @@
+[
+  {
+    "feature": "POS:ADJ",
+    "label": "Adjectives (ADJ)",
+    "family": "POS frequencies",
+    "unit": "fraction of non-space spaCy tokens",
+    "definition": "Number of non-space spaCy tokens tagged ADJ, divided by all non-space spaCy tokens. Punctuation is included in the denominator.",
+    "source_file": "src/features/syntactic_features.py",
+    "source_group": "Syntax",
+    "implementation_note": "A difference of 0.02 is two percentage points."
+  },
+  {
+    "feature": "POS:ADP",
+    "label": "Adpositions (ADP)",
+    "family": "POS frequencies",
+    "unit": "fraction of non-space spaCy tokens",
+    "definition": "Number of non-space spaCy tokens tagged ADP, divided by all non-space spaCy tokens. Punctuation is included in the denominator.",
+    "source_file": "src/features/syntactic_features.py",
+    "source_group": "Syntax",
+    "implementation_note": "A difference of 0.02 is two percentage points."
+  },
+  {
+    "feature": "POS:ADV",
+    "label": "Adverbs (ADV)",
+    "family": "POS frequencies",
+    "unit": "fraction of non-space spaCy tokens",
+    "definition": "Number of non-space spaCy tokens tagged ADV, divided by all non-space spaCy tokens. Punctuation is included in the denominator.",
+    "source_file": "src/features/syntactic_features.py",
+    "source_group": "Syntax",
+    "implementation_note": "A difference of 0.02 is two percentage points."
+  },
+  {
+    "feature": "POS:AUX",
+    "label": "Auxiliaries (AUX)",
+    "family": "POS frequencies",
+    "unit": "fraction of non-space spaCy tokens",
+    "definition": "Number of non-space spaCy tokens tagged AUX, divided by all non-space spaCy tokens. Punctuation is included in the denominator.",
+    "source_file": "src/features/syntactic_features.py",
+    "source_group": "Syntax",
+    "implementation_note": "A difference of 0.02 is two percentage points."
+  },
+  {
+    "feature": "POS:CCONJ",
+    "label": "Coordinating conjunctions (CCONJ)",
+    "family": "POS frequencies",
+    "unit": "fraction of non-space spaCy tokens",
+    "definition": "Number of non-space spaCy tokens tagged CCONJ, divided by all non-space spaCy tokens. Punctuation is included in the denominator.",
+    "source_file": "src/features/syntactic_features.py",
+    "source_group": "Syntax",
+    "implementation_note": "A difference of 0.02 is two percentage points."
+  },
+  {
+    "feature": "POS:DET",
+    "label": "Determiners (DET)",
+    "family": "POS frequencies",
+    "unit": "fraction of non-space spaCy tokens",
+    "definition": "Number of non-space spaCy tokens tagged DET, divided by all non-space spaCy tokens. Punctuation is included in the denominator.",
+    "source_file": "src/features/syntactic_features.py",
+    "source_group": "Syntax",
+    "implementation_note": "A difference of 0.02 is two percentage points."
+  },
+  {
+    "feature": "POS:INTJ",
+    "label": "Interjections (INTJ)",
+    "family": "POS frequencies",
+    "unit": "fraction of non-space spaCy tokens",
+    "definition": "Number of non-space spaCy tokens tagged INTJ, divided by all non-space spaCy tokens. Punctuation is included in the denominator.",
+    "source_file": "src/features/syntactic_features.py",
+    "source_group": "Syntax",
+    "implementation_note": "A difference of 0.02 is two percentage points."
+  },
+  {
+    "feature": "POS:NOUN",
+    "label": "Common nouns (NOUN)",
+    "family": "POS frequencies",
+    "unit": "fraction of non-space spaCy tokens",
+    "definition": "Number of non-space spaCy tokens tagged NOUN, divided by all non-space spaCy tokens. Punctuation is included in the denominator.",
+    "source_file": "src/features/syntactic_features.py",
+    "source_group": "Syntax",
+    "implementation_note": "A difference of 0.02 is two percentage points."
+  },
+  {
+    "feature": "POS:NUM",
+    "label": "Numerals (NUM)",
+    "family": "POS frequencies",
+    "unit": "fraction of non-space spaCy tokens",
+    "definition": "Number of non-space spaCy tokens tagged NUM, divided by all non-space spaCy tokens. Punctuation is included in the denominator.",
+    "source_file": "src/features/syntactic_features.py",
+    "source_group": "Syntax",
+    "implementation_note": "A difference of 0.02 is two percentage points."
+  },
+  {
+    "feature": "POS:PART",
+    "label": "Particles (PART)",
+    "family": "POS frequencies",
+    "unit": "fraction of non-space spaCy tokens",
+    "definition": "Number of non-space spaCy tokens tagged PART, divided by all non-space spaCy tokens. Punctuation is included in the denominator.",
+    "source_file": "src/features/syntactic_features.py",
+    "source_group": "Syntax",
+    "implementation_note": "A difference of 0.02 is two percentage points."
+  },
+  {
+    "feature": "POS:PRON",
+    "label": "Pronouns (PRON)",
+    "family": "POS frequencies",
+    "unit": "fraction of non-space spaCy tokens",
+    "definition": "Number of non-space spaCy tokens tagged PRON, divided by all non-space spaCy tokens. Punctuation is included in the denominator.",
+    "source_file": "src/features/syntactic_features.py",
+    "source_group": "Syntax",
+    "implementation_note": "A difference of 0.02 is two percentage points."
+  },
+  {
+    "feature": "POS:PROPN",
+    "label": "Proper nouns (PROPN)",
+    "family": "POS frequencies",
+    "unit": "fraction of non-space spaCy tokens",
+    "definition": "Number of non-space spaCy tokens tagged PROPN, divided by all non-space spaCy tokens. Punctuation is included in the denominator.",
+    "source_file": "src/features/syntactic_features.py",
+    "source_group": "Syntax",
+    "implementation_note": "A difference of 0.02 is two percentage points."
+  },
+  {
+    "feature": "POS:PUNCT",
+    "label": "Punctuation (PUNCT)",
+    "family": "POS frequencies",
+    "unit": "fraction of non-space spaCy tokens",
+    "definition": "Number of non-space spaCy tokens tagged PUNCT, divided by all non-space spaCy tokens. Punctuation is included in the denominator.",
+    "source_file": "src/features/syntactic_features.py",
+    "source_group": "Syntax",
+    "implementation_note": "A difference of 0.02 is two percentage points."
+  },
+  {
+    "feature": "POS:SCONJ",
+    "label": "Subordinating conjunctions (SCONJ)",
+    "family": "POS frequencies",
+    "unit": "fraction of non-space spaCy tokens",
+    "definition": "Number of non-space spaCy tokens tagged SCONJ, divided by all non-space spaCy tokens. Punctuation is included in the denominator.",
+    "source_file": "src/features/syntactic_features.py",
+    "source_group": "Syntax",
+    "implementation_note": "A difference of 0.02 is two percentage points."
+  },
+  {
+    "feature": "POS:SYM",
+    "label": "Symbols (SYM)",
+    "family": "POS frequencies",
+    "unit": "fraction of non-space spaCy tokens",
+    "definition": "Number of non-space spaCy tokens tagged SYM, divided by all non-space spaCy tokens. Punctuation is included in the denominator.",
+    "source_file": "src/features/syntactic_features.py",
+    "source_group": "Syntax",
+    "implementation_note": "A difference of 0.02 is two percentage points."
+  },
+  {
+    "feature": "POS:VERB",
+    "label": "Verbs (VERB)",
+    "family": "POS frequencies",
+    "unit": "fraction of non-space spaCy tokens",
+    "definition": "Number of non-space spaCy tokens tagged VERB, divided by all non-space spaCy tokens. Punctuation is included in the denominator.",
+    "source_file": "src/features/syntactic_features.py",
+    "source_group": "Syntax",
+    "implementation_note": "A difference of 0.02 is two percentage points."
+  },
+  {
+    "feature": "POS:X",
+    "label": "Other POS tags (X)",
+    "family": "POS frequencies",
+    "unit": "fraction of non-space spaCy tokens",
+    "definition": "Number of non-space spaCy tokens tagged X, divided by all non-space spaCy tokens. Punctuation is included in the denominator.",
+    "source_file": "src/features/syntactic_features.py",
+    "source_group": "Syntax",
+    "implementation_note": "A difference of 0.02 is two percentage points."
+  },
+  {
+    "feature": "Mean tree depth",
+    "label": "Mean tree depth",
+    "family": "Dependency structure",
+    "unit": "nodes",
+    "definition": "Mean of each spaCy sentence's longest root-to-leaf node count; a lone root has depth 1.",
+    "source_file": "src/features/syntactic_features.py",
+    "source_group": "Syntax",
+    "implementation_note": ""
+  },
+  {
+    "feature": "Max tree depth",
+    "label": "Max tree depth",
+    "family": "Dependency structure",
+    "unit": "nodes",
+    "definition": "Maximum longest root-to-leaf node count across spaCy sentences; a lone root has depth 1.",
+    "source_file": "src/features/syntactic_features.py",
+    "source_group": "Syntax",
+    "implementation_note": ""
+  },
+  {
+    "feature": "Mean dep distance",
+    "label": "Mean dep distance",
+    "family": "Dependency structure",
+    "unit": "token-index positions",
+    "definition": "Mean absolute difference between a token's index and its head's index, excluding space tokens, roots and PUNCT-tagged dependents.",
+    "source_file": "src/features/syntactic_features.py",
+    "source_group": "Syntax",
+    "implementation_note": "Original token indices are used; returns zero when no qualifying dependencies exist."
+  },
+  {
+    "feature": "Clauses per sent",
+    "label": "Clauses per sent",
+    "family": "Dependency structure",
+    "unit": "selected dependency relations per sentence",
+    "definition": "Count of non-space tokens with dependency labels in the original CLAUSE_DEPS set, divided by nonempty spaCy sentences.",
+    "source_file": "src/features/syntactic_features.py",
+    "source_group": "Syntax",
+    "implementation_note": "A subordinate-clause proxy; it does not add a main-clause count for every sentence."
+  },
+  {
+    "feature": "Tokens per sent",
+    "label": "Tokens per sent",
+    "family": "Sentence length",
+    "unit": "non-space spaCy tokens per sentence",
+    "definition": "Number of non-space spaCy tokens divided by nonempty spaCy sentences; punctuation tokens count.",
+    "source_file": "src/rq3/features.py",
+    "source_group": "Syntax",
+    "implementation_note": ""
+  },
+  {
+    "feature": "TTR@50",
+    "label": "TTR@50",
+    "family": "Lexical style",
+    "unit": "unique-word fraction",
+    "definition": "Distinct lowercase regex words in the first 50 words, divided by the actual window length (all words if shorter). Words use the original [A-Za-z']+ pattern.",
+    "source_file": "src/rq3/features.py",
+    "source_group": "Lexical diversity",
+    "implementation_note": "Returns zero for no regex words. No minimum-length filter is applied."
+  },
+  {
+    "feature": "Mean sent len",
+    "label": "Mean sent len",
+    "family": "Lexical style",
+    "unit": "regex words per regex sentence",
+    "definition": "Mean regex-word count in nonempty segments formed by splitting raw text on [.!?]+; words use [A-Za-z']+.",
+    "source_file": "src/rq3/features.py",
+    "source_group": "Lexical diversity",
+    "implementation_note": "Uses the original regex segmentation, which differs from spaCy sentence/token boundaries; returns zero if no nonempty segments exist."
+  },
+  {
+    "feature": "Sent len std",
+    "label": "Sent len std",
+    "family": "Lexical style",
+    "unit": "regex words",
+    "definition": "Population standard deviation of regex-word counts in nonempty segments formed by splitting text on [.!?]+.",
+    "source_file": "src/rq3/features.py",
+    "source_group": "Lexical diversity",
+    "implementation_note": "Returns zero if no nonempty segments exist."
+  },
+  {
+    "feature": "Punctuation rate",
+    "label": "Punctuation rate",
+    "family": "Lexical style",
+    "unit": "percent of raw characters",
+    "definition": "Count of raw characters in the original PUNCTUATION set divided by raw text length, multiplied by 100.",
+    "source_file": "src/rq3/features.py",
+    "source_group": "Lexical diversity",
+    "implementation_note": "Original selected characters: \" ' ( ) , - : ; — ‘ ’ “ ”. This set excludes periods, question marks and exclamation marks; returns zero for empty text."
+  },
+  {
+    "feature": "Function-word rate",
+    "label": "Function-word rate",
+    "family": "Lexical style",
+    "unit": "percent of regex words",
+    "definition": "Count of lowercase regex words in the original fixed FUNCTION_WORDS set divided by all regex words, multiplied by 100.",
+    "source_file": "src/rq3/features.py",
+    "source_group": "Lexical diversity",
+    "implementation_note": "Original word list: a, an, and, are, as, at, be, been, but, by, for, from, if, in, is, it, no, not, of, on, or, so, that, the, this, to, was, were, with. This is not spaCy's stop-word list; returns zero if no regex words exist."
+  }
+]

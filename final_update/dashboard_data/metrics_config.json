@@ -1,0 +1,108 @@
+{
+  "cache_version": "app-paired-metrics-v1",
+  "settings": {
+    "bleu": {
+      "tokenize": "13a",
+      "lowercase": false,
+      "smooth_method": "exp",
+      "max_ngram_order": 4,
+      "effective_order": true
+    },
+    "rougeL": {
+      "use_stemmer": true,
+      "rouge_types": [
+        "rougeL"
+      ]
+    },
+    "bertscore": {
+      "model": "roberta-base",
+      "input_limit": 512,
+      "idf": false,
+      "lang": "en",
+      "rescale_with_baseline": true,
+      "use_fast_tokenizer": false
+    },
+    "sbert": {
+      "model": "all-mpnet-base-v2",
+      "input_limit": 512,
+      "normalize_embeddings": true
+    }
+  },
+  "versions": {
+    "sacrebleu": "2.6.0",
+    "rouge-score": "0.1.2",
+    "bert-score": "0.3.13",
+    "sentence-transformers": "6.2.0",
+    "transformers": "5.22.1",
+    "torch": "2.15.0",
+    "tokenizers": "0.23.3"
+  },
+  "model_revisions": {
+    "sbert": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "bertscore": "e2da8e2f811d1448a5b465c236feacd80ffbac7b"
+  },
+  "bertscore_layer": 10,
+  "embedding_dimension": 768,
+  "rouge_lcs": "exact bitset LCS; original tokenizer, stemming and score formula",
+  "previous_run_dir": "2026-11-07_all_metrics_dataset_panels",
+  "batch_size": 16,
+  "pair_chunk_size": 64,
+  "device": "mps",
+  "pair_batch_order": {
+    "bertscore": "Input unique-pair order preserves chain locality; exact-content pairs are deduplicated."
+  },
+  "n_text_identities": 417300,
+  "n_unique_text_contents": 411450,
+  "n_comparison_rows": 928571,
+  "n_unique_pair_identities": 682606,
+  "source_compatibility": {
+    "reason": "Sentence Transformers 6.2 copies checkpoint default384 into tokenizer.model_max_length; existing helper guard mistakes this configurable default for model capacity.",
+    "scope": "Executed notebook only; repository notebooks and helpers unchanged.",
+    "compatibility_source_sha256": "4b88db5ea179e4d47aa7ef9b59aaa8505fdc91aae59512a99afaf57b89aed045",
+    "checkpoint_input_limit": 384,
+    "requested_input_limit": 512,
+    "verified_mpnet_position_capacity": 512,
+    "synthetic_preflight": {
+      "long_input_total_tokens": 602,
+      "retained_content_tokens": 510,
+      "truncated": true,
+      "sbert_embedding_shape": [
+        3,
+        768
+      ],
+      "bertscore_input_limit": 512,
+      "bertscore_self_scores": [
+        1.0,
+        1.0
+      ],
+      "actual_tokenized_width": 512,
+      "actual_nonpadding_tokens": 512,
+      "configured_input_limit": 512
+    },
+    "model_cache": "hub",
+    "models": {
+      "sbert": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+      "bertscore": "e2da8e2f811d1448a5b465c236feacd80ffbac7b"
+    },
+    "device": "mps",
+    "HF_HUB_OFFLINE": "1",
+    "rouge_exact_acceleration": {
+      "scope": "Executed notebook only; no repository package or helper edits",
+      "implementation_sha256": "1fda41e0d54a18502075c615f02620be859ca5c39985d67f09b10bb2bea9a8c1",
+      "validation": "rouge_exact_validation.json",
+      "metric_changes": null
+    }
+  },
+  "prior_scored_text_identities": 210084,
+  "scope": "All caller-selected complete chains; no data split or plots.",
+  "revision": "2026-11-29_reviewed_t0_exclusion",
+  "reviewed_t0_exclusions": [
+    {
+      "dataset": "eli5",
+      "key": "eli5-19891",
+      "source": "PaLM",
+      "text": "\"",
+      "reason": "reviewed_t0_quotation_only"
+    }
+  ]
+}

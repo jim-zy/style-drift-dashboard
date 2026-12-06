@@ -1,0 +1,63 @@
+{
+  "stage": "style",
+  "status": "complete",
+  "signature": "6102c6f37a9b9f44d80cc7fe51e58cd9ceae283ee1689da53016bed20cb2dacc",
+  "configuration": {
+    "model": "en_core_web_sm",
+    "model_version": "3.8.0",
+    "spacy_version": "3.8.18",
+    "disabled": [
+      "ner",
+      "lemmatizer"
+    ],
+    "feature_names": [
+      "POS:ADJ",
+      "POS:ADP",
+      "POS:ADV",
+      "POS:AUX",
+      "POS:CCONJ",
+      "POS:DET",
+      "POS:INTJ",
+      "POS:NOUN",
+      "POS:NUM",
+      "POS:PART",
+      "POS:PRON",
+      "POS:PROPN",
+      "POS:PUNCT",
+      "POS:SCONJ",
+      "POS:SYM",
+      "POS:VERB",
+      "POS:X",
+      "Mean tree depth",
+      "Max tree depth",
+      "Mean dep distance",
+      "Clauses per sent",
+      "Tokens per sent",
+      "TTR@50",
+      "Mean sent len",
+      "Sent len std",
+      "Punctuation rate",
+      "Function-word rate"
+    ],
+    "full_passage": true,
+    "definition_hashes": {
+      "final_update/feature_definitions.py": "a57d63b99338d813a005dd457216e1b6890ec6224427b8a0b302a899d0adfa32",
+      "src/rq3/features.py": "d4356cd05798f9932897b95632f42b148189da576d6706c043020a157542d281",
+      "src/features/syntactic_features.py": "1eead163f34dadd564051b1cd6d28de5d813bba71af84983c7e8a97a9948bb27"
+    }
+  },
+  "text_identities": 417300,
+  "unique_texts": 411450,
+  "reused_texts": 411450,
+  "computed_texts": 0,
+  "remaining_texts": 0,
+  "elapsed_seconds": 2.0158303749999504,
+  "status_counts": {
+    "ok": 417300
+  },
+  "feature_count": 27,
+  "features_path": "style_features.parquet",
+  "original_extraction_summary": "revisions/before_2026-11-29_reviewed_t0_exclusion/style_summary.json",
+  "revision": "2026-11-29_reviewed_t0_exclusion",
+  "operation": "Subset saved feature rows; no feature extraction"
+}

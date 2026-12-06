@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "max_file_bytes_exclusive": 100000000,
+  "content_policy": "All saved rows, columns, text and scores preserved; no extraction or scoring rerun.",
+  "metadata_policy": "Machine-specific absolute paths replaced with portable relative paths or source basenames.",
+  "tables": {
+    "chains.parquet": {
+      "rows": 132653,
+      "parts": 1,
+      "source_sha256": "4fd80826ac79fc3fe5c879fde1eebdf77636d4cd37d37813a5343bc47173b1e3",
+      "logical_content_sha256": "1ee5b152044cf3161016d0ea5b281dcb3f942c70d41aee31b4963392431f7e06"
+    },
+    "texts.parquet": {
+      "rows": 417300,
+      "parts": 2,
+      "source_sha256": "3b6d6b2d96cb93a0b1f890ec1adb2a9e7df8325faa4dfc221a2a7a2f6271aabd",
+      "logical_content_sha256": "9270b153b67f6a19465477d8dab4f1f26896dbfd4795a9f27ee553fa7a9a0fde"
+    },
+    "pair_scores.parquet": {
+      "rows": 928571,
+      "parts": 2,
+      "source_sha256": "f0519ec19f9e429dd437700a1df45eff91b9e6a14d46979280c7e9a3bd65a635",
+      "logical_content_sha256": "fcf024b6448627f60aae1f00e07773f32306e67b08ce66da55cd675b39658d0f"
+    },
+    "semantic_coverage.parquet": {
+      "rows": 834600,
+      "parts": 1,
+      "source_sha256": "0e99375729b5083a06a090d63e623933f9b66ad98dced2b04a21ba340c0dee7c",
+      "logical_content_sha256": "b6740a9be505e77f131a3cf02adbbc6bbe04609a8f309f7ec98f6d5e99cc332a"
+    },
+    "style_features.parquet": {
+      "rows": 417300,
+      "parts": 1,
+      "source_sha256": "948b238726964bd4d6d0a9354f480ccb1cb1f6f4951ca39a178181b41edc6c0f",
+      "logical_content_sha256": "3eb05a4e5f8d7c29ccb4df478a11b68e88acd81c4c3c36b49d9bfc70d0c887bf"
+    }
+  },
+  "files": [
+    {
+      "path": "chains.parquet",
+      "size_bytes": 18513140,
+      "sha256": "4fd80826ac79fc3fe5c879fde1eebdf77636d4cd37d37813a5343bc47173b1e3"
+    },
+    {
+      "path": "manifest/preparation.json",
+      "size_bytes": 4942,
+      "sha256": "2edd173f4fc455f9ebc01f4f7d05dd4227a5366af5b268517ffed422de3fe6be"
+    },
+    {
+      "path": "metrics_config.json",
+      "size_bytes": 3346,
+      "sha256": "b1ead3ce9549f95d0a9f0cdc6ca970f44ec4db6185e943bc9e251e7ddc3d4930"
+    },
+    {
+      "path": "metrics_summary.json",
+      "size_bytes": 1626,
+      "sha256": "137ab98ee923c41d53b8f19389c331dff32aef61d5c9f183311e030bbe5fcece"
+    },
+    {
+      "path": "pair_scores.parquet/part-00000.parquet",
+      "size_bytes": 70438089,
+      "sha256": "aa3918cb93d5298b60dae3c1b8a0140235ae3bb933e81b93e68245af2902f06f"
+    },
+    {
+      "path": "pair_scores.parquet/part-00001.parquet",
+      "size_bytes": 70456304,
+      "sha256": "2ead04928ca8d5861152f57f9ac45eadc852a41a8d86de5902f15909d4a1e66e"
+    },
+    {
+      "path": "semantic_coverage.parquet",
+      "size_bytes": 58042916,
+      "sha256": "0e99375729b5083a06a090d63e623933f9b66ad98dced2b04a21ba340c0dee7c"
+    },
+    {
+      "path": "style_feature_definitions.json",
+      "size_bytes": 12646,
+      "sha256": "8d84670100970d0aa45524da334ff07bff00ddb8f1b4ca5bf21c447f6ce1069c"
+    },
+    {
+      "path": "style_features.parquet",
+      "size_bytes": 50431455,
+      "sha256": "948b238726964bd4d6d0a9354f480ccb1cb1f6f4951ca39a178181b41edc6c0f"
+    },
+    {
+      "path": "style_summary.json",
+      "size_bytes": 1758,
+      "sha256": "b824889f11badaf80b95509f49a7e7b38326c9e0c2b0e31c32423d807b4573ca"
+    },
+    {
+      "path": "texts.parquet/part-00000.parquet",
+      "size_bytes": 61225739,
+      "sha256": "9afb164e54923bd49cfcb4b4536df87c565800d27af51ebbacab7aa1c25b0429"
+    },
+    {
+      "path": "texts.parquet/part-00001.parquet",
+      "size_bytes": 64423068,
+      "sha256": "ccc35378a74dcc872733d093646bd2661c06bf955a0f2f984ab02c1abea173d0"
+    }
+  ],
+  "total_data_bytes": 393555029
+}

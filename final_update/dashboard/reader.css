@@ -1,0 +1,111 @@
+.passage-text {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    color: inherit;
+    font-family: inherit;
+    font-size: 1rem;
+    line-height: 1.65;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    tab-size: 4;
+}
+
+/* Scope the overlay to the rewrite card; the original remains untouched. */
+.st-key-rewrite_card {
+    position: relative;
+    padding: 0 !important;
+    gap: 0 !important;
+    overflow: hidden !important;
+}
+
+.st-key-rewrite_card [class*="st-key-rewrite_text_"] {
+    height: 100% !important;
+    min-height: 0 !important;
+    padding: 1rem 3.5rem !important;
+    overflow-y: auto !important;
+}
+
+.st-key-rewrite_card > [data-testid="stLayoutWrapper"]:has(> [class*="st-key-rewrite_text_"]) {
+    min-height: 0 !important;
+    overflow: hidden !important;
+}
+
+/* Keyed containers sit inside Streamlit layout wrappers. Take those wrappers
+   out of the text flow so pagination stays fixed while the passage scrolls. */
+.st-key-rewrite_card > [data-testid="stLayoutWrapper"]:has(> .st-key-stage_previous_zone),
+.st-key-rewrite_card > [data-testid="stLayoutWrapper"]:has(> .st-key-stage_next_zone) {
+    position: absolute !important;
+    top: 0;
+    bottom: 0;
+    width: 48px !important;
+    height: 100% !important;
+    z-index: 2;
+}
+
+.st-key-rewrite_card > [data-testid="stLayoutWrapper"]:has(> .st-key-stage_previous_zone) {
+    left: 2px;
+}
+
+.st-key-rewrite_card > [data-testid="stLayoutWrapper"]:has(> .st-key-stage_next_zone) {
+    /* Leave the text scrollbar accessible at the outside edge. */
+    right: 12px;
+}
+
+.st-key-stage_previous_zone,
+.st-key-stage_next_zone {
+    height: 100% !important;
+    justify-content: center;
+    align-items: center;
+}
+
+.st-key-stage_previous_zone button,
+.st-key-stage_next_zone button {
+    opacity: 0;
+    pointer-events: none;
+    width: 40px;
+    min-height: 40px;
+    padding: 0;
+    border-radius: 50%;
+    box-shadow: 0 2px 10px rgb(0 0 0 / 12%);
+    transition: opacity 120ms ease;
+}
+
+/* Keep a descriptive accessible name while displaying only the chevron. */
+.st-key-stage_previous_zone button [data-testid="stMarkdownContainer"],
+.st-key-stage_next_zone button [data-testid="stMarkdownContainer"] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.st-key-stage_previous_zone:hover button:not(:disabled),
+.st-key-stage_next_zone:hover button:not(:disabled),
+.st-key-stage_previous_zone button:focus-visible:not(:disabled),
+.st-key-stage_next_zone button:focus-visible:not(:disabled) {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.st-key-stage_previous_zone button:disabled,
+.st-key-stage_next_zone button:disabled {
+    visibility: hidden;
+}
+
+@media (hover: none), (pointer: coarse) {
+    .st-key-stage_previous_zone button:not(:disabled),
+    .st-key-stage_next_zone button:not(:disabled) {
+        opacity: 1;
+        pointer-events: auto;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .st-key-stage_previous_zone button,
+    .st-key-stage_next_zone button {
+        transition: none;
+    }
+}
